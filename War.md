@@ -1,5 +1,5 @@
 ## Starting a Siege
-To start a siege, you must be either the king of a nation or have the General rank. The siege will cost the nation bank 4 Gold Ingots per plot of the besieged town. Place a colored banner in the wilderness near a town's claims, now you've started a siege, A nation can only have a maximum of 3 sieges active at once. PVP and explosions will be enabled in said town. 
+To start a siege, you must be either the king of a nation or have the General rank. The siege will cost the nation bank 4 Gold Ingots per plot of the besieged town. Place a colored banner in the wilderness near a town's claims, now you've started a siege, A nation can only have a maximum of 3 sieges active at once. PVP will be enabled in said town. 
 ## Winning Sieges
 Sieges can last for a maximum of 3 days, at which the side with the most points will end up winning the siege. Remaining close to the colored banner you placed will earn you 10 points per 10 minutes per player. Killing enemies near the besieged town will earn you 150 points per kill.
 ## Surrendering a Siege
