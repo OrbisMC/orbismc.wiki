@@ -14,4 +14,3 @@ If a town is deleted or it falls, it remains in a ruined state for a day until i
 3. **Assign combat ranks** - Find residents who can be trusted to fight for your town or nation, and assign them military ranks.
 4. **Make friends & allies** - Diplomacy is critical. As a mayor, diplomacy can be the difference between your town remaining independant, within a friendly nation, or occupied by an expansionistic empire. As a king, diplomacy can be the difference between your nation succeeding, and its annihilation.
 
-Credits to Goosius
